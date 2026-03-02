@@ -11,6 +11,7 @@ export {NavigationControl} from './components/navigation-control';
 export {ScaleControl} from './components/scale-control';
 export {Source} from './components/source';
 export {Layer} from './components/layer';
+export {LayerOrderManager} from './components/layer-order-manager';
 export {useControl} from './components/use-control';
 export {MapProvider, useMap} from './components/use-map';
 
@@ -25,6 +26,7 @@ export type {NavigationControlProps} from './components/navigation-control';
 export type {ScaleControlProps} from './components/scale-control';
 export type {SourceProps} from './components/source';
 export type {LayerProps} from './components/layer';
+export type {LayerOrderManagerProps} from './components/layer-order-manager';
 
 // Types
 export * from './types/common';
