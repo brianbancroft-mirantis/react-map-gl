@@ -1,5 +1,6 @@
 import * as React from 'react';
 import {useContext, useEffect, useMemo, useState, useRef, cloneElement} from 'react';
+import {syncLayerOrder} from './layer-order-manager';
 import {MapContext} from './map';
 import assert from '../utils/assert';
 import {deepEqual} from '../utils/deep-equal';
@@ -127,6 +128,16 @@ export function Source(props: SourceProps) {
     source = createSource(map, id, props);
   }
   propsRef.current = props;
+
+  const childLayerIds = React.Children.toArray(props.children)
+    .filter(child => React.isValidElement(child) && (child as React.ReactElement).props.id)
+    .map(child => (child as React.ReactElement).props.id as string);
+
+  useEffect(() => {
+    if (map && source) {
+      syncLayerOrder(map, childLayerIds);
+    }
+  });
 
   return (
     (source &&

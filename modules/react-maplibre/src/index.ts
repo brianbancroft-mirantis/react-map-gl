@@ -13,6 +13,7 @@ export {TerrainControl} from './components/terrain-control';
 export {LogoControl} from './components/logo-control';
 export {Source} from './components/source';
 export {Layer} from './components/layer';
+export {LayerOrderManager} from './components/layer-order-manager';
 export {useControl} from './components/use-control';
 export {MapProvider, useMap} from './components/use-map';
 
@@ -29,6 +30,7 @@ export type {TerrainControlProps} from './components/terrain-control';
 export type {LogoControlProps} from './components/logo-control';
 export type {SourceProps} from './components/source';
 export type {LayerProps} from './components/layer';
+export type {LayerOrderManagerProps} from './components/layer-order-manager';
 
 // Types
 export * from './types/common';
